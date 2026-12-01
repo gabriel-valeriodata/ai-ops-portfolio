@@ -85,8 +85,8 @@ example: "the runner-up costs $31 more and earns $25 less loyalty credit."
   per year, and the most recently updated trials.
 - The starts-per-year chart counts only trials that started, in completed
   years, so a partial year does not look like a drop or a peak.
-- Change the condition in the sidebar, or edit `DEFAULT_QUERY` in
-  `clinicaltrials_client/clinicaltrials.py`.
+- Change the condition in the sidebar, or edit the `TOPICS` presets in
+  `clinicaltrials_client/app.py`.
 
 ## Company second-brain plan
 

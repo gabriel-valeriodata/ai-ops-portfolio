@@ -6,8 +6,7 @@ default source is the curated sample fares.
 Replaces the `primp`-based default fetcher in fast_flights with cloakbrowser,
 a stealth Chromium binary (`~/.local/bin/cloakbrowser`) driven via Playwright.
 This is needed because Google Flights increasingly bot-blocks non-browser
-clients, and the research (research/SYNTHESIS.md) confirmed that
-stealth browser automation is the only viable path for live flight scraping.
+clients (see research/SYNTHESIS.md).
 
 The wrapper:
   1. Launches cloakbrowser's stealth Chromium via Playwright.

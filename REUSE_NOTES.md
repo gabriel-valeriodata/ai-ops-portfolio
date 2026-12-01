@@ -192,9 +192,8 @@ layer for the dashboard.
    is a smoke test that prints a live sample + the error path. Import
    `fetch_studies()` / `FetchResult` for programmatic use.
 3. `app.py` exposes `aggregate()`, `kpis()`, `by_*()` (pure, testable) and
-   `render(st)` (Streamlit layer). Edit the condition query string at the
-   top of `clinicaltrials.py` (`DEFAULT_QUERY`) to track a different disease
-   space.
+   `render(st)` (Streamlit layer). Edit the `TOPICS` presets at the top of
+   `app.py` to track a different disease space.
 
 **Key insight:** the dashboard surfaces ~7 decision-useful cuts, not a raw
 dump. The "so what" per view matters: recruitment status = where a patient
