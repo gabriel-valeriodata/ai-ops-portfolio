@@ -1,0 +1,16 @@
+# Tool and runtime state (session logs, caches)
+.omc/
+.claude/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+
+# Vendored compiled wheels (28 MB, Linux + Python 3.14 only). Install instead:
+#   pip install fast-flights
+flight_scorer/_libs/
+
+# Documents (PDF) stay out of the repository
+*.pdf

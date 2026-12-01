@@ -1,0 +1,13 @@
+# Flight scorer dependencies
+#
+# The Streamlit web UI (app.py) is the only hard dependency. The CLI core
+# (flight_tool.py) and the synthetic generator (fares_synthetic.py) still run on
+# the Python standard library alone — Streamlit is needed only for the browser UI.
+streamlit>=1.45,<1.68  # browser UI (app.py); tested up to 1.67
+#
+# Core tool runs on the Python standard library alone (sample-fare fallback).
+# The optional live-fare adapter (fares_fli.py) uses fast-flights v3, which
+# wraps Google Flights with no API key / no signup. Install it with this pin
+# (or drop a vendored copy in _libs/, which fares.py adds to sys.path). If the
+# endpoint is down, the tool auto-falls back to sample fares.
+fast-flights>=3,<4   # optional: enables the live-fare source (v3 API)

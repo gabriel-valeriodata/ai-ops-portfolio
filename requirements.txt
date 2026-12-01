@@ -1,0 +1,9 @@
+# Hub (multipage Streamlit app) dependencies.
+# Upper bound pinned so a fresh install matches what was tested (the dashboard
+# uses width="stretch", which needs >=1.45 and would break under a future 2.x).
+streamlit>=1.45,<1.68  # tested up to 1.67; later 1.x may drop use_container_width
+requests>=2.31
+pandas>=2.0
+# Optional: live Google Flights fares in the flight scorer. Without it the
+# scorer uses the curated sample or the synthetic fares.
+fast-flights>=3,<4
